@@ -215,7 +215,7 @@ logShipping:
     # -- Image repository. (Optional)
     repository: ghcr.io/fluent/fluent-bit
     # -- Overrides the image tag. (Optional)
-    tag: "4.1.1"
+    tag: "5.2.2"
     # -- Image pull policy. (Optional)
     pullPolicy: IfNotPresent
 
