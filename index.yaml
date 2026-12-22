@@ -2474,6 +2474,28 @@ entries:
     version: 0.1.0
   ocean-metric-exporter:
   - apiVersion: v2
+    appVersion: 1.0.6
+    created: "2026-12-22T15:30:32.118507221Z"
+    description: A Helm chart for Ocean Metric Exporter
+    digest: 13ba28ecc283283013a57c8bfde5ff1b49656b792470ae82183b99d72a9b8dc9
+    home: https://github.com/spotinst/charts/tree/main/charts/ocean-metric-exporter
+    icon: https://docs.spot.io/_media/images/spot_mark.png
+    keywords:
+    - spot
+    - ocean
+    - metric
+    - exporter
+    maintainers:
+    - email: ng-spot-info@netapp.com
+      name: spotinst
+    name: ocean-metric-exporter
+    sources:
+    - https://github.com/spotinst/spotinst-kubernetes-exporter
+    type: application
+    urls:
+    - https://github.com/spotinst/charts/releases/download/ocean-metric-exporter-1.1.2/ocean-metric-exporter-1.1.2.tgz
+    version: 1.1.2
+  - apiVersion: v2
     appVersion: 1.0.5
     created: "2025-08-25T15:07:41.206136595Z"
     description: A Helm chart for Ocean Metric Exporter
