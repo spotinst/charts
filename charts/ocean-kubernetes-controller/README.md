@@ -1,6 +1,6 @@
 # ocean-kubernetes-controller
 
-![Version: 0.1.80](https://img.shields.io/badge/Version-0.1.80-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.4.0](https://img.shields.io/badge/AppVersion-2.4.0-informational?style=flat-square)
+![Version: 0.1.81](https://img.shields.io/badge/Version-0.1.81-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2.4.0](https://img.shields.io/badge/AppVersion-2.4.0-informational?style=flat-square)
 
 A Helm chart for Ocean Kubernetes Controller.
 
@@ -148,6 +148,7 @@ Kubernetes: `>=1.20.0-0`
 | spotinst.disableAutoUpdate | bool | `false` | Disable auto update. (Optional) |
 | spotinst.disableAutomaticRightSizing | bool | `false` | Disable automatic RightSizing. (Optional) |
 | spotinst.enableCsrApproval | bool | `true` | Enable CSR approval. (Optional) |
+| spotinst.enableGpuMetrics | bool | `true` | Enable collection of GPU utilization metrics from the NVIDIA DCGM exporter. (Optional) |
 | spotinst.insecureSkipTLSVerify | bool | `false` | Disable TLS certificate validation. (Optional) |
 | spotinst.proxyUrl | string | `""` | Proxy URL. (Optional) |
 | spotinst.readonly | bool | `false` | Sets the controller to read-only mode, removing write permissions and disabling autoscaling. (Optional) |
